@@ -1,0 +1,6 @@
+1. Extraia o ZIP. Abra a pasta floricultura2 no NetBeans (File > Open Project).
+2. No MySQL Workbench, execute banco.sql. O script não apaga tabelas existentes.
+3. Confira src/main/java/conexao/Conexao.java: servidor localhost:3306, banco bd_floricultura, usuário root, senha root (valores originais). Ajuste se necessário.
+4. Execute views.TelaPrincipal (Run File). Menu Gerenciar: Cliente, Categoria, Funcionario e Flor.
+5. Teste criar, selecionar, editar e excluir em cada tela. Crie categoria antes da flor; exclua a flor antes da categoria.
+Compilação javac --release 17 concluída. MySQL e editor Design não testados neste ambiente.
